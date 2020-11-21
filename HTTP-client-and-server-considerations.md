@@ -19,7 +19,8 @@ Also see https://github.com/sunng87/ring-jetty9-adapter.
 
 ## Java 11 client
 Java 11 client. Based on https://github.com/schmee/java-http-clj minus the specs.
-Adds 2.28MB to the binary. See branch `java-11-client`. 
+Adds 2.28MB to the binary. See branch `java-11-client`.
+Another client: [coax](https://github.com/exoscale/coax)
 
 ## Ring jetty
 See https://github.com/BrunoBonacci/graalvm-clojure/tree/master/ring-jetty and branch `java-11-client-and-jetty`
