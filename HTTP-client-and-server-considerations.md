@@ -6,6 +6,10 @@ Currently babashka exposes http-kit's client and server. Http-kit seems like a g
 
 This issue keeps track of the current state of GraalVM supported Clojure HTTP clients and servers so we can fall back on alternatives if the need arises.
 
+## TODO
+
+Evaluate https://github.com/metosin/pohjavirta
+
 ## Binary size
 
 Http-kit has the best binary size of all client+servers tested so far. It only adds 1.3MB to the size of babashka for both the server and client. The branch `java-11-client-and-jetty` has a Java 11 http client and Ring core + Jetty adapter. This adds 4.8MB in total.
