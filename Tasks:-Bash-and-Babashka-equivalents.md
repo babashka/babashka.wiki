@@ -1,0 +1,46 @@
+This page translates common operations in bash with the equivalent in babashka.
+
+## Environment Variable
+
+* **bash**: `$FOO`
+* **bb**: `(System/getenv "FOO")`
+
+## And Operator
+* **bash**: `foo && bar`
+* **bb**: `(shell "foo") (shell "bar")`
+
+## Or operator
+* **bash**: `foo || bar`
+* **bb**: `(shell {:continue true} "foo") (shell "bar")`
+
+## Pipe Operator
+* **bash**: `echo hello | cat`
+* **bb**: `(-> (shell {:out :string} "echo hello") (shell "cat"))`
+
+## Save Command Result
+* **bash**: `entries=$(ls)`
+* **bb**: `(def entries (shell {:out :string} "ls"))`
+
+## Change Directory
+* **bash**: `cd foo && install.sh`
+* **bb**: `(shell {:dir "foo"} "install.sh")`
+* This isn't quite the same as the bash version will stay in the new directory.
+
+## Create a File
+* **bash**: `ls > result.txt`
+* **bb**: `(shell {:out "result.txt"} "ls"))`
+
+## Append a File
+* **bash**: `ls >> file.txt`
+* **bb**: `(spit "file.txt" (:out (shell {:out :string} "ls") :append true)`
+
+## File Predicates
+* **bash**: `test ...`
+* **bb**: See [babashka.fs](https://babashka.org/fs/) predicates e.g. `fs/directory?`
+
+TODO:
+- Redirect stderr
+- set -e and other options
+- functions
+- for, while, etc.
+
