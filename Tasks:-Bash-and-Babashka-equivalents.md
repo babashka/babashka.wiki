@@ -1,4 +1,4 @@
-This page translates common operations in bash with the equivalent in babashka.
+This page translates common operations in bash with the equivalent in babashka tasks. Examples below use [shell](https://book.babashka.org/#_shell) which executes a subprocess synchronously.
 
 ## Environment Variable
 
@@ -38,9 +38,16 @@ This page translates common operations in bash with the equivalent in babashka.
 * **bash**: `test ...`
 * **bb**: See [babashka.fs](https://babashka.org/fs/) predicates e.g. `fs/directory?`
 
+
+## Arguments to a task
+* **bash**: `$@`
+* **bb**: `*command-line-args*`
+
+
 TODO:
-- Redirect stderr
+- Redirect stderr and input
 - set -e and other options
 - functions
 - for, while, etc.
+- option parsing
 
