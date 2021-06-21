@@ -1,4 +1,4 @@
-This page translates common operations in bash with the equivalent in babashka tasks. Examples below use [shell](https://book.babashka.org/#_shell) which executes a subprocess synchronously.
+This page translates common operations in bash with the equivalent in babashka. Examples below use [shell](https://book.babashka.org/#_shell) which executes a subprocess synchronously. `shell` is available as a top-level fn for [tasks](https://book.babashka.org/#tasks). For bb scripts, refer it in with `(require '[babashka.tasks :refer [shell]])`.
 
 ## Environment Variable
 
