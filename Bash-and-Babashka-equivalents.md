@@ -45,7 +45,7 @@ This page translates common operations in bash with the equivalent in babashka. 
 
 ## Current process executable
 
-* **bash**: `$0`
+* **bash**: `$BASH`
 * **bb**: `(-> (java.lang.ProcessHandle/current) .info .command .get)`
 
 TODO:
