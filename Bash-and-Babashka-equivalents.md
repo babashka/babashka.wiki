@@ -48,6 +48,17 @@ This page translates common operations in bash with the equivalent in babashka. 
 * **bash**: `$BASH`
 * **bb**: `(-> (java.lang.ProcessHandle/current) .info .command .get)`
 
+## Path to main script
+
+* **bash**: `$0`
+* **bb**: `(System/getProperty "babashka.file")` (Not set for tasks)
+
+## Path to current file
+
+* **bash**: `$BASH_SOURCE`
+* **bb**: `*file*`
+
+
 TODO:
 - Redirect stderr and input
 - set -e and other options
