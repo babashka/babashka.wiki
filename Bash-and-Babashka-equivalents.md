@@ -58,6 +58,14 @@ This page translates common operations in bash with the equivalent in babashka. 
 * **bash**: `$BASH_SOURCE`
 * **bb**: `*file*`
 
+## Run script pipped from STDIN
+* **bash**: `bash -s < script.sh`
+* **bb**: `bb -e '(load-string (slurp *in*))' < script.clj`
+
+## Run local script on remote server (bb installed)
+
+* **bash**: `ssh user@remotehost 'bash -s' < script.sh`
+* **bb**: `ssh user@remotehost "bb -e '(load-string (slurp *in*))'" < script.clj`
 
 TODO:
 - Redirect stderr and input
