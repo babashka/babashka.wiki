@@ -28,7 +28,7 @@ This page translates common operations in bash with the equivalent in babashka. 
 
 ## Create a File
 * **bash**: `ls > result.txt`
-* **bb**: `(shell {:out "result.txt"} "ls"))`
+* **bb**: `(shell {:out "result.txt"} "ls")`
 
 ## Append a File
 * **bash**: `ls >> file.txt`
