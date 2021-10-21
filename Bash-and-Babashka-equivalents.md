@@ -58,7 +58,7 @@ This page translates common operations in bash with the equivalent in babashka. 
 * **bash**: `$BASH_SOURCE`
 * **bb**: `*file*`
 
-## Run script pipped from STDIN
+## Run script piped from STDIN
 * **bash**: `bash -s < script.sh`
 * **bb**: `bb -e '(load-string (slurp *in*))' < script.clj`
 
