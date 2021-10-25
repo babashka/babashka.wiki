@@ -1,4 +1,4 @@
-# Start an babashka nREPL server for the current project and connect to it
+# Start a babashka nREPL server for the current project and connect to it
 
 Similar to the `cider-jack-in-clj` function you can add the
 following to your config to start an babashka nREPL server for the
