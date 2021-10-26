@@ -2,9 +2,9 @@ Currently babashka exposes http-kit's client and server. Http-kit seems like a g
 
 - http-kit becomes unmaintained due to not enough people using it anymore.
 - http-kit becomes too far behind on current tech like HTTP2. Curl (accessible via babashka.curl) supports http2 though.
-- http-kit's inability of streaming without holding everything in memory becomes a problem. Babashka.curl may offer a good alternative for downloading big files.
+- http-kit's inability to stream without holding everything in memory becomes a problem. Babashka.curl may offer a good alternative for downloading big files.
 
-This issue keeps track of the current state of GraalVM supported Clojure HTTP clients and servers so we can fall back on alternatives if the need arises.
+This issue keeps track of the current state of GraalVM supported Clojure HTTP clients and servers, so we can fall back on alternatives if the need arises.
 
 ## TODO
 
