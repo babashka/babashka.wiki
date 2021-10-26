@@ -21,3 +21,7 @@ current project and connect to it.
        (start-file-process "babashka" "*babashka*" "bb" "--nrepl-server" "0")
        process-filter)))
 ```
+
+# Emacs, Clomacs, Clojure and Babashka
+
+The [Clomacs](https://github.com/clojure-emacs/clomacs) library allows comunication between elisp and a Clojure from a nrepl-server. This [repository](https://github.com/davidpham87/prelude/blob/749a2aa5101f7685542a0acf26d9435ce4027646/personal/clomacs/README.md) illustrate how Babashka could be leveraged to create elisp functions for converting between file formats or transform string inputs.
