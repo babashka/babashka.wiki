@@ -69,7 +69,7 @@ This page translates common operations in bash with the equivalent in babashka. 
 
 Note: if you need to use stdin for `sudo`, use this instead:
 
-* **bb**: `SCRIPT=`cat script.clj` && ssh -t user@remotehost "bb -e '$SCRIPT'"`
+* **bb**: `SCRIPT=$(cat script.clj) && ssh -t user@remotehost "bb -e '$SCRIPT'"`
 
 TODO:
 - Redirect stderr and input
