@@ -19,5 +19,7 @@ In this case we want to convert some old PCX files from DOS, whose names are cap
         (sh "convert" f "-resize" "200%" (str root ".png"))
   ))
 ```
+Run with 
 
+    convert.clj *PCX
 
