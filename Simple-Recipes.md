@@ -6,7 +6,10 @@ Batch convert a directory of images from one format to another with Imagemagick 
 
 In this case we want to convert some old PCX files from DOS, whose names are capitalized, into png files with lower-case names.
 
-This example illustrates grabbing a collection of filenames sent via a glob (and received in the script with the name `*command-line-args*`
+This example illustrates : 
+
+- grabbing a collection of filenames sent via a glob (and received in the script with the name `*command-line-args*`
+- using `sh` to run an external shell command 
 
 ```
 #!/usr/bin/env bb
