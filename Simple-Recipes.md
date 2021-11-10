@@ -21,5 +21,5 @@ In this case we want to convert some old PCX files from DOS, whose names are cap
 ```
 Run with 
 
-    convert.clj *PCX
+    ./convert.clj *PCX
 
