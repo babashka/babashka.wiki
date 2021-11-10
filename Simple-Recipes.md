@@ -9,7 +9,9 @@ In this case we want to convert some old PCX files from DOS, whose names are cap
 This example illustrates : 
 
 - grabbing a collection of filenames sent via a glob (and received in the script with the name `*command-line-args*`)
-- using `sh` to run an external shell command 
+- using `sh` to run an external shell command
+
+Save the following in a file called `convert.clj` 
 
 ```
 #!/usr/bin/env bb
@@ -24,7 +26,7 @@ This example illustrates :
         (sh "convert" f "-resize" "200%" (str root ".png"))
   ))
 ```
-Run with 
+And run with 
 
     ./convert.clj *PCX
 
