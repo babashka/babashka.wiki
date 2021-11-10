@@ -1,5 +1,7 @@
 A page with some simple, common tasks.
 
+### Batch image conversion
+
 Batch convert a directory of images from one format to another with Imagemagick convert.
 
 In this case we want to convert some old PCX files from DOS, whose names are capitalized, into png files with lower-case names
