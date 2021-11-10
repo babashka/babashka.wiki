@@ -8,7 +8,7 @@ In this case we want to convert some old PCX files from DOS, whose names are cap
 
 This example illustrates : 
 
-- grabbing a collection of filenames sent via a glob (and received in the script with the name `*command-line-args*`
+- grabbing a collection of filenames sent via a glob (and received in the script with the name `*command-line-args*`)
 - using `sh` to run an external shell command 
 
 ```
