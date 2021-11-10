@@ -10,6 +10,7 @@ This example illustrates :
 
 - grabbing a collection of filenames sent via a glob (and received in the script with the name `*command-line-args*`)
 - using `sh` to run an external shell command
+- standard Clojure string processing, as available within your script
 
 Save the following in a file called `convert.clj` 
 
