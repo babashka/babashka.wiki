@@ -12,3 +12,15 @@ npx: installed 96 in 4.544s
 $ ./hello
 Hello world!
 ``` 
+
+If your project contains dependencies you can first create an uberjar from your dependencies:
+
+```
+$ bb uberjar deps.jar
+``` 
+
+and then produce the executable including the dependencies like this:
+
+```
+$ npx caxa --input . --output hello -- "{{caxa}}/bb" "-cp" "{{caxa}}/deps.jar" "{{caxa}}/foo.clj"
+```
