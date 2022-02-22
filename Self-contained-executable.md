@@ -24,3 +24,8 @@ and then produce the executable including the dependencies like this:
 ```
 $ npx caxa --input . --output hello -- "{{caxa}}/bb" "-cp" "{{caxa}}/deps.jar" "{{caxa}}/foo.clj"
 ```
+
+Things to note:
+
+- Make sure you split command line arguments into separate strings, like: `"-cp" "{{caxa/deps.jar}}"` and not like: `"-cp {{caxa/deps.jar}}"`.
+- With `--input .` caxa will include everything in the current directory. If you run caxa multiple times, it will also include the binary that it wrote previously into the new binary resulting an unnecessarily big binary, so make sure to clean up each time.
