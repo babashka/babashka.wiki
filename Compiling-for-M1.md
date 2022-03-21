@@ -1,5 +1,5 @@
 # 1. Custom JDK
-Download custom graal jdk from this post:
+Download custom graal jdk from this post (only tested with OpenJDK 17):
 [Graal M1 Issue](https://github.com/oracle/graal/issues/2666#issuecomment-1070515958) 
 
 
