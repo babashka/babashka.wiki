@@ -2,7 +2,11 @@
 
 Download GraalVM for M1 by following [these instructions](https://github.com/oracle/graal/issues/2666#issuecomment-1074884020).
 
-# 2. Build babashka
+# 2. Clone the babashka repo
+
+See https://github.com/babashka/babashka/blob/master/doc/dev.md#clone-repository
+
+# 3. Build babashka
 
 Check out the `m1` branch.
 
