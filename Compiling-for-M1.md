@@ -4,17 +4,12 @@ Download GraalVM for M1 by following [these instructions](https://github.com/ora
 
 # 2. Build babashka
 
-Modify `scripts/compile`:
-
-Add the following to the args list at line 45:
-```
-"--initialize-at-build-time=jdk.internal.net.http.common.DebugLogger,jdk.internal.net.http.websocket.WebSocketImpl,jdk.internal.net.http.common.Utils"
-```
+Check out the `m1` branch.
 
 Run:
 ```
-$ scripts/uberjar
-$ GRAAL_HOME=/path/to/compiled/graal scripts/compile
+$ script/uberjar
+$ GRAALVM_HOME=/path/to/graal script/compile
 ```
 
 # More information:
