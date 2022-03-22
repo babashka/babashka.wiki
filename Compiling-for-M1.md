@@ -9,7 +9,7 @@ Check out the `m1` branch.
 Run:
 ```
 $ script/uberjar
-$ GRAALVM_HOME=/path/to/graal script/compile
+$ GRAALVM_HOME=/path/to/graal/Contents/Home script/compile
 ```
 
 # More information:
