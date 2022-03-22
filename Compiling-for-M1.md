@@ -8,8 +8,6 @@ See https://github.com/babashka/babashka/blob/master/doc/dev.md#clone-repository
 
 # 3. Build babashka
 
-Check out the `m1` branch.
-
 Run:
 ```
 $ export GRAALVM_HOME=/path/to/graal/Contents/Home
