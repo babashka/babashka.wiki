@@ -8,8 +8,8 @@ Check out the `m1` branch.
 
 Run:
 ```
-$ script/uberjar
-$ GRAALVM_HOME=/path/to/graal/Contents/Home script/compile
+$ export GRAALVM_HOME=/path/to/graal/Contents/Home
+$ script/uberjar && script/compile
 ```
 
 # More information:
