@@ -15,5 +15,17 @@ complete -f -F _bb_complete bb # autocomplete filenames as well
 ```
 
 ## Zsh
-
 Save [this `_bb`](https://leahneukirchen.org/dotfiles/.zfunc/_bb) and put it into your `$fpath`.
+
+Or another alternative:
+```
+# babashka tasks completer
+_bb_tasks() {
+    local BB_TASKS=(`bb tasks|bb -io '(->> *input* (drop 2) (map #(-> % (str/split #" ") first)))'`)
+    compadd -a BB_TASKS
+    local BB_HELP=(`bb help|bb -io '(->> *input* (map #(->> % (re-find #"^  ([-a-z]+)") second)) (filter some?))'`)
+    compadd -a BB_HELP
+    _files # autocomplete filenames as well
+}
+compdef _bb_tasks bb
+```
