@@ -4,6 +4,16 @@ The babashka book lists a few completion implementations [here](https://book.bab
 
 ## Bash
 
+```
+# babashka tasks completer
+_bb_complete() {
+    BB_TASKS=$(bb tasks|bb -io '(->> *input* (drop 2) (map #(-> % (str/split #" ") first)))')
+    BB_HELP=$(bb help|bb -io '(->> *input* (map #(->> % (re-find #"^  ([-a-z]+)") second)) (filter some?))')
+    COMPREPLY=($(compgen -W "$BB_TASKS $BB_HELP" -- "${COMP_WORDS[$COMP_CWORD]}"))
+}
+complete -f -F _bb_complete bb # autocomplete filenames as well
+```
+
 ## Zsh
 
 Save [this `_bb`](https://leahneukirchen.org/dotfiles/.zfunc/_bb) and put it into your `$fpath`.
