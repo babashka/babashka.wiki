@@ -23,8 +23,13 @@ Or another alternative:
 _bb_tasks() {
     local BB_TASKS=(`bb tasks|bb -io '(->> *input* (drop 2) (map #(-> % (str/split #" ") first)))'`)
     compadd -a BB_TASKS
+
+    # complete subcommands and options
     local BB_HELP=(`bb help|bb -io '(->> *input* (map #(->> % (re-find #"^  ([-a-z]+)") second)) (filter some?))'`)
     compadd -a BB_HELP
+    # OR to complete options
+    # _gnu_generic #complete options
+
     _files # autocomplete filenames as well
 }
 compdef _bb_tasks bb
