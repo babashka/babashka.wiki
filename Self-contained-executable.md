@@ -4,7 +4,7 @@ With [caxa](https://github.com/leafac/caxa/issues/44#issuecomment-1046879087) it
 
 ```
 $ echo '(println "Hello world!")' > foo.clj
-$ bash <(curl https://raw.githubusercontent.com/babashka/babashka/master/install) --version 0.7.6-SNAPSHOT --dir .
+$ bash <(curl https://raw.githubusercontent.com/babashka/babashka/master/install) --dir .
 $ ./bb foo.clj
 Hello world!
 $ npx caxa --input . --output hello -- "{{caxa}}/bb" "{{caxa}}/foo.clj"
