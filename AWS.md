@@ -15,4 +15,4 @@
 
 ## Articles
 
-...
+- [Deploy babashka script to AWS Lambda](https://www.jocas.lt/blog/post/babashka-aws-lambda/) - Dainius Jocas
