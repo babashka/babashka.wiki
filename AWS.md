@@ -4,7 +4,7 @@
 
 ## Tools
 
-- [Holy Lambda](https://github.com/FieryCod/holy-lambda) - The extraordinary simple, performant, and extensible custom AWS Lambda runtime for Clojure.
+- [Holy Lambda](https://github.com/FieryCod/holy-lambda) - The extraordinary simple, performant, and extensible custom AWS Lambda runtime for Clojure. Features a [Babashka backend](https://fierycod.github.io/holy-lambda/#/babashka-backend-tutorial) in addition to its Clojure and Native backends.
 - [Blambda](https://github.com/jmglov/blambda) - Custom runtime for AWS Lambda that lets you write functions using Babashka
 - [Babashka Lambda Layer](https://github.com/dainiusjocas/babashka-lambda-layer)
 
