@@ -16,3 +16,6 @@
 ## Articles
 
 - [Deploy babashka script to AWS Lambda](https://www.jocas.lt/blog/post/babashka-aws-lambda/) - Dainius Jocas
+- Blambda:
+  - [Introduction to Blambda](https://jmglov.net/blog/2022-07-03-blambda.html)
+  - [Dogfooding Blambda: revenge of the pod people](https://jmglov.net/blog/2022-07-04-dogfooding-blambda-1.html)
