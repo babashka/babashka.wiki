@@ -1,14 +1,14 @@
-Currently babashka exposes http-kit's client and server. Http-kit seems like a good fit for a scripting utility like babashka, so for now we're good. There may be reasons to move away to alternatives in the future:
+# EDIT 2023: 
 
-- http-kit becomes unmaintained due to not enough people using it anymore.
+https://github.com/babashka/http-client will be the recommended http client in babashka which solves all of the below issues. It will be included as a built-in.
+
+# HTTP client considerations
+
+Currently babashka exposes http-kit's client. Http-kit seems like a good fit for a scripting utility like babashka, so for now we're good. There may be reasons to move away to alternatives in the future:
+
 - http-kit becomes too far behind on current tech like HTTP2. Curl (accessible via babashka.curl) supports http2 though.
 - http-kit's inability to stream without holding everything in memory becomes a problem. Babashka.curl may offer a good alternative for downloading big files.
-
-This issue keeps track of the current state of GraalVM supported Clojure HTTP clients and servers, so we can fall back on alternatives if the need arises.
-
-## TODO
-
-Evaluate https://github.com/metosin/pohjavirta
+- babashka.curl shells out to curl and sometimes having an OS process per request is too much overhead. Also on Windows it causes issues if the default curl isn't up to date.
 
 ## Binary size
 
@@ -18,6 +18,7 @@ Http-kit has the best binary size of all client+servers tested so far. It only a
 Httpkit doesn't have http2 support. Ring jetty also doesn't have this but can support it in the future. The Java 11 client does have HTTP2 support.
 
 ## Websocket support
+
 Httpkit offers websocket support. Ring jetty does not have this built-in. Portal uses the websocket support from httpkit at the moment.
 Also see https://github.com/sunng87/ring-jetty9-adapter.
 
