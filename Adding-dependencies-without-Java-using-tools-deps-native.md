@@ -31,7 +31,10 @@ This should be considered experimental.
              (edn/read-string (slurp hash-file))
              (let [cp (->> (@lazy-create-basis {:project
                                                `{:aliases {:my-deps {:replace-deps ~deps
-                                                                     :replace-paths []}}}
+                                                                     :replace-paths []
+                                                                     :classpath-overrides {org.clojure/spec.alpha ""
+                                                                                           org.clojure/core.specs.alpha ""
+                                                                                           org.clojure/clojure ""}}}}
                                                :aliases [:my-deps]})
                            :classpath-roots)]
                (io/make-parents hash-file)
