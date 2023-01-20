@@ -1,3 +1,6 @@
+The following adds dependencies to a babashka script using [tools-deps-native](https://github.com/babashka/tools-deps-native).
+This should be considered experimental.
+
 ``` clojure
 (require '[babashka.pods :as pods]
          '[babashka.fs :as fs]
