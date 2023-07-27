@@ -28,6 +28,16 @@ current project and connect to it.
                                       (rename-buffer "*babashka-repl*"))))))))
 ```
 
+# Using Builtin cider-jack-in-universal
+
+Cider also supports an interactive universal method of connecting to a babashka project with [Universal Jack In](https://docs.cider.mx/cider/basics/up_and_running.html#universal-jack-in). A TLDR from the docs would use their example and bind `F12` to jack-in to a Babashka repl with the following snippet.
+
+``` emacs-lisp
+(global-set-key (kbd "<f12>") (lambda ()
+                                (interactive)
+                                (cider-jack-in-universal 3)))
+```
+
 # Emacs, Clomacs, Clojure and Babashka
 
 The [Clomacs](https://github.com/clojure-emacs/clomacs) library allows comunication between elisp and a Clojure from a nrepl-server. This [repository](https://github.com/davidpham87/prelude/blob/749a2aa5101f7685542a0acf26d9435ce4027646/personal/clomacs/README.md) illustrate how Babashka could be leveraged to create elisp functions for converting between file formats or transform string inputs.
