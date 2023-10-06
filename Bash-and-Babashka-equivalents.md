@@ -11,7 +11,7 @@ This page translates common operations in bash with the equivalent in babashka. 
 
 ## Or operator
 * **bash**: `foo || bar`
-* **bb**: `(or (try (zero? (:exit (shell {:continue true} "foo"))) (catch Exception _ nil)) (shell "bar"))`
+* **bb**: `(or (try (shell "foo") (catch Exception _ nil)) (shell "bar"))`
 
 ## Pipe Operator
 * **bash**: `echo hello | cat`
