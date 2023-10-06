@@ -19,7 +19,7 @@ This page translates common operations in bash with the equivalent in babashka. 
 
 ## Save Command Result
 * **bash**: `entries=$(ls)`
-* **bb**: `(def entries (shell {:out :string} "ls"))`
+* **bb**: `(def entries (:out (shell {:out :string} "ls")))`
 
 ## Change Directory
 * **bash**: `cd foo && install.sh`
