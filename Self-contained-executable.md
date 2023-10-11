@@ -1,3 +1,19 @@
+# Uberjar
+
+You can make a self-contained binary using an [uberjar](https://book.babashka.org/#_uberjar).
+Given an uberjar `uber.jar`, download a version of babashka from Github releases. Pick version 1.3.186(-SNAPSHOT) or later.
+
+> NOTE: at this time of writing you need the development from [here](https://github.com/babashka/babashka-dev-builds/releases/tag/v1.3.186-SNAPSHOT)
+
+```
+$ curl -sLO https://github.com/babashka/babashka-dev-builds/releases/download/v1.3.186-SNAPSHOT/babashka-1.3.186-SNAPSHOT-linux-amd64-static.tar.gz
+$ tar xzvf babashka-1.3.186-SNAPSHOT-linux-amd64-static.tar.gz
+$ cat ./bb uber.jar > my-binary
+$ chmod +x ./my-binary
+```
+
+Now you can run `./my-binary` which invokes the `-main` function of your uberjar.
+
 # Caxa
 
 With [caxa](https://github.com/leafac/caxa/issues/44#issuecomment-1046879087) it is possible to create a self-contained executable from your babashka project:
