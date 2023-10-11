@@ -10,7 +10,7 @@ current project and connect to it.
 (defun cider-jack-in-babashka (&optional project-dir)
     "Start a utility CIDER REPL backed by Babashka, not related to a specific project."
     (interactive)
-    (let ((project-dir (or project-dir (project-root (project-current t)))))
+    (lexical-let ((project-dir (or project-dir (project-root (project-current t)))))
       (nrepl-start-server-process
        project-dir
        "bb --nrepl-server 0"
