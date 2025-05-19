@@ -4,8 +4,8 @@ You can make a self-contained binary using an [uberjar](https://book.babashka.or
 Given an uberjar `uber.jar` that works with `bb --jar uber.jar`, download a version of babashka from [Github releases](https://github.com/babashka/babashka/releases). Pick version 1.3.186 or later.
 
 ```
-$ curl -sLO https://github.com/babashka/babashka-dev-builds/releases/download/v1.3.186-SNAPSHOT/babashka-1.3.186-SNAPSHOT-linux-amd64-static.tar.gz
-$ tar xzvf babashka-1.3.186-SNAPSHOT-linux-amd64-static.tar.gz
+$ curl -sLO https://github.com/babashka/babashka/releases/download/v1.12.200/babashka-1.12.200-macos-aarch64.tar.gz
+$ tar xzvf babashka-1.12.200-macos-aarch64.tar.gz
 $ cat ./bb uber.jar > my-binary
 $ chmod +x ./my-binary
 ```
