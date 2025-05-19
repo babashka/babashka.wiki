@@ -1,7 +1,7 @@
 # Uberjar
 
 You can make a self-contained binary using an [uberjar](https://book.babashka.org/#_uberjar).
-Given an uberjar `uber.jar` that works with `bb --jar uber.jar`, download a version of babashka from [Github releases](https://github.com/babashka/babashka/releases). Pick version 1.3.186(-SNAPSHOT) or later.
+Given an uberjar `uber.jar` that works with `bb --jar uber.jar`, download a version of babashka from [Github releases](https://github.com/babashka/babashka/releases). Pick version 1.3.186 or later.
 
 ```
 $ curl -sLO https://github.com/babashka/babashka-dev-builds/releases/download/v1.3.186-SNAPSHOT/babashka-1.3.186-SNAPSHOT-linux-amd64-static.tar.gz
