@@ -1,6 +1,6 @@
 # Self-contained executable from uberjar
 
-You can make a self-contained binary using an [uberjar](https://book.babashka.org/#_uberjar).
+You can make a self-contained binary using an uberjar. This uberjar can be made with babashka itself, see the [uberjar](https://book.babashka.org/#_uberjar) section in the book.
 Given an uberjar `uber.jar` that works with `bb --jar uber.jar`, download a version of babashka from [Github releases](https://github.com/babashka/babashka/releases). Pick version 1.3.186 or later.
 
 ```
