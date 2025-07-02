@@ -2,7 +2,7 @@
 
 Basically you just need to enable [Linux binary compatibility](https://docs.freebsd.org/en/books/handbook/linuxemu/) and use statically compiled babashka version.
 
-Enable Linux API and start service:
+Enable Linux ABI and start service:
 
 ```sh
 sysrc linux_enable="YES"
