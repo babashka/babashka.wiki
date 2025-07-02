@@ -28,6 +28,8 @@ Finally run babashka:
 rlwrap ./bb
 ```
 
+## Install script
+
 To use the official babashka install script, you need to install `bash` and `curl` or `wget`.
 
 ``` sh
