@@ -29,6 +29,11 @@ rlwrap ./bb
 ```
 
 To use the official babashka install script, you need to install `bash` and `curl` or `wget`.
+
+``` sh
+pkg install curl bash
+```
+
 With that in place, the following should install the latest babaskha into `/usr/local/bin`:
 
 ```sh
