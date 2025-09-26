@@ -12,9 +12,7 @@ $ chmod +x ./my-binary
 
 Now you can run `./my-binary` which invokes the `-main` function of your uberjar. This is effectively the same as running `./bb --jar uber.jar` but all within one self-contained-binary.
 
-Note that you can build a binary for every OS and architecture that babashka is available on this way, by downloading the specific version of babashka.
- 
-
+Note that you can build a binary for every OS and architecture that babashka is available on by downloading the specific version of babashka, regardless of the machine OS/arch you are building on.
 
 ## Tasks
 
