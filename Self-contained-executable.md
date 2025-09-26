@@ -6,9 +6,7 @@ Given an uberjar `uber.jar` that works with `bb --jar uber.jar`, download a vers
 ```
 $ curl -sLO https://github.com/babashka/babashka/releases/download/v1.12.200/babashka-1.12.200-macos-aarch64.tar.gz
 $ tar xzvf babashka-1.12.200-macos-aarch64.tar.gz
-...
-Bundle the jar with bb, using the local path to bb, eg /usr/local/bin/bb 
-$ cat /usr/local/bin/bb uber.jar > my-binary
+$ cat ./bb uber.jar > my-binary
 $ chmod +x ./my-binary
 ```
 
