@@ -12,6 +12,10 @@ $ chmod +x ./my-binary
 
 Now you can run `./my-binary` which invokes the `-main` function of your uberjar. This is effectively the same as running `./bb --jar uber.jar` but all within one self-contained-binary.
 
+Note that you can build a binary for every OS and architecture that babashka is available on this way, by downloading the specific version of babashka.
+ 
+
+
 ## Tasks
 
 To package babashka tasks along with your self-contained binary, copy `bb.edn` on to your classpath to `META-INF/bb.edn`, so if the `"resources"` directory is on your classpath, copy it to `resources/META-INF/bb.edn`.
