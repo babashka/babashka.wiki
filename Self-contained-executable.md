@@ -1,4 +1,4 @@
-# Self-contained executable from uberjar
+# Self-contained executable from uberjar (recommended)
 
 You can make a self-contained binary using an uberjar. This uberjar can be made with babashka itself, see the [uberjar section in the book](https://book.babashka.org/#_uberjar).
 Given an uberjar `uber.jar` that works with `bb --jar uber.jar`, download a version of babashka from [Github releases](https://github.com/babashka/babashka/releases). Pick version 1.3.186 or later.
@@ -28,7 +28,7 @@ Then create a `-main` function which invokes your tasks:
     (tasks/run (symbol task))))
 ```
 
-# Caxa
+# Caxa (deprecated)
 
 With [caxa](https://github.com/leafac/caxa/issues/44#issuecomment-1046879087) it is possible to create a self-contained executable from your babashka project:
 
