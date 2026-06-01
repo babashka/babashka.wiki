@@ -1,3 +1,7 @@
+## Update June 1st 2026
+
+Read the official install docs for FreeBSD here now: https://github.com/babashka/babashka#freebsd
+
 ## Minimal setup
 
 Basically you just need to enable [Linux binary compatibility](https://docs.freebsd.org/en/books/handbook/linuxemu/) and use statically compiled babashka version.
