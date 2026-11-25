@@ -14,7 +14,7 @@ service linux start
 pkg install linux_base-rl9
 ```
 
-Fetch statically built babashka, then unpack it:
+Download a bb archive and unpack it:
 
 ```sh
 fetch https://github.com/babashka/babashka/releases/download/v1.13.230/babashka-1.13.230-linux-amd64.tar.gz
