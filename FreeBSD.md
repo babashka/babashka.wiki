@@ -16,8 +16,8 @@ service linux start
 Fetch statically built babashka, then unpack it:
 
 ```sh
-fetch https://github.com/babashka/babashka/releases/download/v1.12.204/babashka-1.12.204-linux-amd64-static.tar.gz
-tar --gz -xf babashka-1.12.204-linux-amd64-static.tar.gz
+fetch https://github.com/babashka/babashka/releases/download/v1.13.230/babashka-1.13.230-linux-amd64.tar.gz
+tar --gz -xf babashka-1.13.230-linux-amd64.tar.gz
 ```
 
 Install `rlwrap` (optional):
