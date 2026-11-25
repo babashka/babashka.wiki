@@ -35,7 +35,7 @@ To use the official babashka install script, you need to install `bash` and `cur
 pkg install curl bash
 ```
 
-With that in place, the following should install the latest babaskha into `/usr/local/bin`:
+With that in place, the following should install the latest babashka into `/usr/local/bin`:
 
 ```sh
 pkg install linux_base-rl9 # if you want to use babashka.ffi
