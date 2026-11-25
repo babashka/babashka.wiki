@@ -4,13 +4,14 @@ Read the official install docs for FreeBSD here now: https://github.com/babashka
 
 ## Minimal setup
 
-Basically you just need to enable [Linux binary compatibility](https://docs.freebsd.org/en/books/handbook/linuxemu/) and use statically compiled babashka version.
+Basically you just need to enable [Linux binary compatibility](https://docs.freebsd.org/en/books/handbook/linuxemu/) and download a babashka binary.
 
 Enable Linux ABI and start service:
 
 ```sh
 sysrc linux_enable="YES"
 service linux start
+pkg install linux_base-rl9
 ```
 
 Fetch statically built babashka, then unpack it:
