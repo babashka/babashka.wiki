@@ -20,16 +20,10 @@ fetch https://github.com/babashka/babashka/releases/download/v1.13.230/babashka-
 tar --gz -xf babashka-1.13.230-linux-amd64.tar.gz
 ```
 
-Install `rlwrap` (optional):
+Then run babashka:
 
 ```sh
-pkg install rlwrap
-```
-
-Finally run babashka:
-
-```sh
-rlwrap ./bb
+./bb
 ```
 
 ## Install script
@@ -43,6 +37,7 @@ pkg install curl bash
 With that in place, the following should install the latest babaskha into `/usr/local/bin`:
 
 ```sh
+pkg install curl bash linux_base-rl9 # if you want to use babashka.ffi
 curl -sLO https://raw.githubusercontent.com/babashka/babashka/master/install
 chmod +x ./install
 ./install
