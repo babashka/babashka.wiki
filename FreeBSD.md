@@ -38,7 +38,7 @@ pkg install curl bash
 With that in place, the following should install the latest babaskha into `/usr/local/bin`:
 
 ```sh
-pkg linux_base-rl9 # if you want to use babashka.ffi
+pkg install linux_base-rl9 # if you want to use babashka.ffi
 curl -sLO https://raw.githubusercontent.com/babashka/babashka/master/install
 chmod +x ./install
 ./install
